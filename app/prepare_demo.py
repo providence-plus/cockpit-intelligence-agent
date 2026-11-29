@@ -13,6 +13,9 @@ from app.source_watch import fetch_configuration
 from app.us_display_audit import RAW, TUCSON_PHOTO
 
 
+WEB_ASSETS = Path(__file__).resolve().parents[1] / "prototype" / "assets"
+
+
 def prepare(directory=RAW, *, fetch=fetch_configuration):
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
@@ -48,7 +51,18 @@ def prepare(directory=RAW, *, fetch=fetch_configuration):
             return name, kind in {"honda", "hyundai"}, f"{type(error).__name__} · {url}"
 
     with ThreadPoolExecutor(max_workers=4) as workers:
-        return list(workers.map(get, sources))
+        results = list(workers.map(get, sources))
+    return results
+
+
+def link_preview_images(directory=RAW, preview=WEB_ASSETS):
+    """Copy the two instrument photos where the static workbench can show them."""
+    preview = Path(preview)
+    preview.mkdir(parents=True, exist_ok=True)
+    for name in ("honda-instrument.jpg", "tucson-instrument.jpg"):
+        source = Path(directory) / name
+        if source.exists():
+            (preview / name).write_bytes(source.read_bytes())
 
 
 def main():
@@ -57,6 +71,10 @@ def main():
         status = error or "ready"
         print(f"{name} · {status}" + (" · optional source unavailable" if error and not required else ""))
         failed |= bool(required and error)
+    try:
+        link_preview_images()
+    except OSError as error:
+        print(f"preview images · {type(error).__name__}")
     return int(failed)
 
 
