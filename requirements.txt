@@ -1,0 +1,12 @@
+APScheduler>=3.11,<4
+fastapi>=0.115,<1
+httpx>=0.28,<1
+langgraph>=1,<2
+langgraph-checkpoint-sqlite>=3.1,<4
+openai>=2,<4
+pillow>=10,<14
+pypdf>=7,<8
+pydantic>=2.9,<3
+python-multipart>=0.0.22,<1
+streamlit>=1.67,<2
+uvicorn>=0.34,<1

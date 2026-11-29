@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+data/
+.venv/
+.deps/
+.env
+*.log
+
+# local working notes and tooling
+.workbuddy/
+AGENTS.md
+docs/superpowers/
+*.mp4
+*.zip

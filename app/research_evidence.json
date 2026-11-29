@@ -1,0 +1,51 @@
+[
+  {
+    "vehicle": "honda", "scene": "controls", "kind": "review", "fit": "us",
+    "title": "Car and Driver 试驾评测",
+    "url": "https://www.caranddriver.com/honda/cr-v-hybrid-2026",
+    "anchor": "Interior, Comfort, and Cargo",
+    "summary": "评测描述中控屏下方有三个空调旋钮，并记录了可重新配置的数字仪表。页面列出了 Sport Touring 的实测车规格。"
+  },
+  {
+    "vehicle": "hyundai", "scene": "controls", "kind": "video", "fit": "us",
+    "title": "Cars.com 的 Tucson Hybrid Limited 实车评测",
+    "url": "https://www.cars.com/videos/the-2026-hyundai-tucson-hybrid-is-big-on-interior-space-and-features-review-6397222269112/",
+    "anchor": "页面文字稿 · 中控与空调段落",
+    "summary": "评测者介绍了试驾车的两块 12.3 英寸屏幕，以及位于中控下方的电容触控空调面板。文字稿提供了布局证据，触控耗时和误触次数待实测。"
+  },
+  {
+    "vehicle": "honda", "scene": "connectivity", "kind": "forum", "fit": "unknown",
+    "title": "车主描述打开 CarPlay 黑屏",
+    "url": "https://www.reddit.com/r/crvhybrid/comments/1rt8da1/wireless_carplay_troubles_pls_help/",
+    "anchor": "主帖",
+    "summary": "发帖者自述驾驶 2026 CR‑V Hybrid Sport Touring，车机其他页面能用，进入 CarPlay 时出现黑屏，稍后画面恢复。市场、手机和车机版本未确认。"
+  },
+  {
+    "vehicle": "honda", "scene": "connectivity", "kind": "forum", "fit": "unknown",
+    "title": "同车型讨论中也有连接正常的反馈",
+    "url": "https://www.reddit.com/r/crvhybrid/comments/1tnnjnl/anyone_having_carplay_problems_with_2026_sport/",
+    "anchor": "评论区",
+    "summary": "有评论者表示自己的 2026 Sport Touring CR‑V 没有遇到 CarPlay 问题。评论没有给出足以和其他个案比较的测试条件。"
+  },
+  {
+    "vehicle": "hyundai", "scene": "connectivity", "kind": "forum", "fit": "unknown",
+    "title": "车主描述无线 CarPlay 无法重新连接",
+    "url": "https://www.reddit.com/r/HyundaiTucson/comments/1s4ll46/bluetooth_wireless_carplay_issues/",
+    "anchor": "主帖及回复",
+    "summary": "发帖者自述驾驶 2026 Tucson Hybrid Limited，取消配对后重新配对仍无法连接。评论中的手机版本与重启结果各异，不能据此判断症状的原因。"
+  },
+  {
+    "vehicle": "honda", "scene": "connectivity", "kind": "video", "fit": "reference",
+    "title": "CR‑V 实车视频中的 iPhone 配对章节",
+    "url": "https://www.youtube.com/watch?v=LK-Opu1DwIk&t=1375s",
+    "anchor": "22:55 · 作者章节目录",
+    "summary": "作者将这一章标为 iPhone 连接与 Apple CarPlay 设置。视频同时列出加拿大 Touring Hybrid 与美国 Sport Touring Hybrid 的名称，拍摄车辆市场待核。可用于定位操作示例，章节目录无法给出配对耗时。"
+  },
+  {
+    "vehicle": "honda", "scene": "connectivity", "kind": "bulletin", "fit": "reference",
+    "title": "Honda 技术通告 26-024 早期版本",
+    "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037708-0001.pdf#page=1",
+    "anchor": "第 1 页 · 适用范围与症状",
+    "summary": "早期原文记录无线 CarPlay 下 Siri 停止响应。适用配置随版本变化，请在情报动态下查阅最新通告。"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "provenance": "synthetic_config_captures",
+  "baseline": {"honda": "9", "hyundai": "12.3"},
+  "templates": {
+    "honda": "<title>2026 Honda CR-V | Honda Info Center</title><p>{display}-Inch Color Touch-Screen with Google built-in, HondaLink® plus Wireless Apple CarPlay® and Android Auto™ Compatibility (Sport Touring Hybrid)</p><p>10.2-Inch Digital Instrument Cluster (Sport Touring Hybrid)</p>",
+    "hyundai": "<title>2026 Tucson Hybrid Limited | Trim Details | Hyundai USA</title><p>{display}-Inch Touchscreen Display with Navigation</p><p>12.3-Inch Digital Instrument Cluster</p><p>Wireless Apple CarPlay® integration for your iPhone® Wireless Android Auto™ integration</p>"
+  },
+  "cases": [
+    {
+      "id": "monitor-01",
+      "intent": "首次归档和重复检查无需建案",
+      "polls": [{}, {}],
+      "statuses": [["new", "new"], ["unchanged", "unchanged"]],
+      "investigations": []
+    },
+    {
+      "id": "monitor-02",
+      "intent": "HTML 改版但字段一致无需建案",
+      "polls": [{}, {"honda": {"markup": "layout-v2"}}],
+      "statuses": [["new", "new"], ["capture_changed", "unchanged"]],
+      "investigations": []
+    },
+    {
+      "id": "monitor-03",
+      "intent": "规格字段变化保留同范围新旧证据",
+      "polls": [{}, {"honda": {"display": "9.5"}}, {}],
+      "statuses": [["new", "new"], ["facts_changed", "unchanged"], ["unchanged", "unchanged"]],
+      "investigations": [
+        {"source": "us-honda-display", "versions": [1, 2], "display": ["9", "9.5"], "status": "review"}
+      ]
+    },
+    {
+      "id": "monitor-04",
+      "intent": "新版本到达后仍能调查此前未消费的两次变化",
+      "polls": [{}, {"honda": {"display": "9.5"}}, {"honda": {"display": "9.7"}}],
+      "statuses": [["new", "new"], ["facts_changed", "unchanged"], ["facts_changed", "unchanged"]],
+      "investigations": [
+        {"source": "us-honda-display", "versions": [1, 2], "display": ["9", "9.5"], "status": "review"},
+        {"source": "us-honda-display", "versions": [2, 3], "display": ["9.5", "9.7"], "status": "review"}
+      ]
+    },
+    {
+      "id": "monitor-05",
+      "intent": "来源访问失败后恢复，继续使用最后成功版本",
+      "polls": [{}, {"honda": {"fail": true}}, {"honda": {"display": "9.5"}}],
+      "statuses": [["new", "new"], ["failed", "unchanged"], ["facts_changed", "unchanged"]],
+      "investigations": [
+        {"source": "us-honda-display", "versions": [1, 2], "display": ["9", "9.5"], "status": "review"}
+      ]
+    },
+    {
+      "id": "monitor-06",
+      "intent": "复核意见能撤下变化并保留审核前报告",
+      "polls": [{}, {"hyundai": {"display": "13.3"}}],
+      "statuses": [["new", "new"], ["unchanged", "facts_changed"]],
+      "investigations": [
+        {"source": "us-hyundai-display", "versions": [1, 2], "display": ["12.3", "13.3"], "status": "review"}
+      ],
+      "reject_previous": true,
+      "expected_conflict": true
+    }
+  ]
+}

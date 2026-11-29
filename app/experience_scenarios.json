@@ -1,0 +1,170 @@
+{
+  "reviewed_on": "2026-11-28",
+  "sources": {
+    "honda_google": {
+      "publisher": "Honda Info Center",
+      "kind": "厂商功能说明摘记",
+      "origin_group": "honda-manufacturer",
+      "anchor": "The Feature · Sport Touring Hybrid · Voice control",
+      "url": "https://www.hondainfocenter.com/2026/CR-V/Feature-Guide/Interior-Features/Google-built-in-Sport-Touring-Hybrid/"
+    },
+    "hyundai_voice": {
+      "publisher": "Hyundai USA",
+      "kind": "厂商视频章节摘记",
+      "origin_group": "hyundai-manufacturer",
+      "anchor": "00:39 账号条件 · 01:42 车控 · 02:01 导航",
+      "url": "https://www.youtube.com/watch?v=rv-PmsN_FDk&t=102s"
+    },
+    "honda_hvac": {
+      "publisher": "Honda Owners Manual",
+      "kind": "厂商手册摘记",
+      "origin_group": "honda-manufacturer",
+      "anchor": "Using Automatic Climate Control · To rapidly defrost the windows",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3D42626IOM/enu/details/131288047-391949.html"
+    },
+    "honda_hvac_edmunds": {
+      "publisher": "Edmunds",
+      "kind": "独立实车评测摘记",
+      "origin_group": "edmunds-2026-crv-test",
+      "anchor": "How does the Honda CR-V drive? · How comfortable is the Honda CR-V?",
+      "url": "https://www.edmunds.com/car-news/2026-honda-cr-v-full-rating-review.html"
+    },
+    "honda_climate_photo": {
+      "publisher": "Honda Info Center",
+      "kind": "厂商图片链接",
+      "origin_group": "honda-manufacturer",
+      "anchor": "Automatic Climate Control System · 页面首图",
+      "url": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2026-CR-V/7-Features/MY26_CRV_I1_HVAC.ashx",
+      "scope_source": "https://www.hondainfocenter.com/2026/CR-V/Feature-Guide/Interior-Features/Automatic-Climate-Control-System/"
+    },
+    "tucson_cars": {
+      "publisher": "Cars.com",
+      "kind": "独立实车视频文字稿摘记",
+      "origin_group": "cars-com-2026-compact-suv-challenge",
+      "anchor": "About the video · Transcript · Limited trim / lower center stack",
+      "url": "https://www.cars.com/videos/the-2026-hyundai-tucson-hybrid-is-big-on-interior-space-and-features-review-6397222269112/"
+    },
+    "tucson_jd": {
+      "publisher": "J.D. Power",
+      "kind": "独立实车评测摘记",
+      "origin_group": "jdpower-2026-tucson-limited-test",
+      "anchor": "Test vehicle · Independent Expert Opinion: Hyundai Tucson Hybrid Infotainment System Review",
+      "url": "https://www.jdpower.com/cars/expert-reviews/2026-hyundai-tucson-hybrid-review"
+    },
+    "tucson_climate_photo": {
+      "publisher": "Cars.com",
+      "kind": "独立实车图片链接",
+      "origin_group": "cars-com-2026-compact-suv-challenge",
+      "anchor": "评测图集 · 2026 Hyundai Tucson Hybrid Limited AWD, climate control",
+      "url": "https://images.cars.com/cldstatic/wp-content/uploads/hyundai-tucson-hybrid-limited-awd-2026-24-interior-climate-control-scaled.jpg",
+      "scope_source": "https://www.cars.com/articles/the-2026-hyundai-tucson-hybrid-is-a-great-value-but-its-ride-quality-needs-work-review-526453/"
+    },
+    "tucson_hvac": {
+      "publisher": "Hyundai USA",
+      "kind": "厂商视频章节摘记",
+      "origin_group": "hyundai-manufacturer",
+      "anchor": "01:11 Windshield & Rear Window Defrost",
+      "url": "https://www.youtube.com/watch?v=VNH4G1qyImA&t=71s"
+    },
+    "honda_carplay": {
+      "publisher": "Honda Owners Manual",
+      "kind": "厂商手册摘记",
+      "origin_group": "honda-manufacturer",
+      "anchor": "Apple CarPlay · General Settings / Connections / Manage Device Connections",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3D42626IOM/enu/details/131288047-494791.html"
+    },
+    "tucson_forum": {
+      "publisher": "Reddit · r/HyundaiTucson",
+      "kind": "论坛个案摘记",
+      "origin_group": "reddit-tucson-1sawezg",
+      "anchor": "My first few day impressions of my new ’26 Tucson limited hybrid · 单条车主自述",
+      "url": "https://www.reddit.com/r/HyundaiTucson/comments/1sawezg/my_first_few_day_impressions_of_my_new_26_tucson/"
+    }
+  },
+  "scenarios": [
+    {
+      "dimension": "voice",
+      "title": "一条语音命令同时调温并查找加油站",
+      "protocol": "驻车、原车导航、按厂商要求登录。先分别测试调温与搜索，再说同一句组合指令，检查温度反馈、地点确认和部分失败提示。",
+      "next_check": "画面同时收录口令、温度读数和导航结果。逐项记录执行、未执行和耗时，并记录车机软件与联网状态。",
+      "observations": [
+        {
+          "source": "honda_google",
+          "scope": {"brand": "honda", "model_year": 2026, "market": "US", "trim": "Sport Touring Hybrid"},
+          "text": "厂商说明列出方控语音键、屏幕 Gemini 图标和「Hey Google」三个入口，并举例可调整空调或查找停靠点。同一句组合指令的结果待测。"
+        },
+        {
+          "source": "hyundai_voice",
+          "scope": {"brand": "hyundai", "model_year": 2026, "market": "US"},
+          "text": "Hyundai 官方教程列 2025 年起 Tucson Hybrid 为适用车型（需配备），分别给出方控语音入口、已启用的 Bluelink 账号要求、车控与导航章节。Limited 的组合任务结果待测。"
+        },
+        {
+          "source": "tucson_forum",
+          "scope": {"brand": "hyundai", "model_year": 2026, "trim": "Limited"},
+          "text": "论坛单条反馈提到温度、座椅等语音车控可能需要逐项发送。发帖人所用市场、软件版本及复现条件待核。"
+        }
+      ]
+    },
+    {
+      "dimension": "hmi",
+      "title": "在原车地图界面调温并打开前挡除雾",
+      "protocol": "两车驻车、地图前台、相同起始温度。先把主驾温度调高两度，再打开前挡除雾。逐步看手的位置、图标状态和地图是否保持。",
+      "next_check": "请各补一段含手部与中控的连续录像，记录旋钮或触控目标、反馈、视线离开时间与误触。",
+      "observations": [
+        {
+          "source": "honda_hvac_edmunds",
+          "scope": {"brand": "honda", "model_year": 2026, "market": "US"},
+          "text": "Edmunds 的试车报告把 CR-V 的空调控件描述为实体控件。该评测记录试过 Sport Touring Hybrid，空调段落未单独写明配置。"
+        },
+        {
+          "source": "honda_hvac",
+          "scope": {"brand": "honda", "model_year": 2026, "market": "US"},
+          "text": "2026 CR-V Hybrid 手册有前挡快速除雾独立按键的操作说明，并说明开启时温控切到同步模式。样车反馈待录。"
+        },
+        {
+          "source": "honda_climate_photo",
+          "scope": {"brand": "honda", "model_year": 2026, "market": "US"},
+          "text": "Honda 温控说明页配有官方面板图，配图的确切配置待核。"
+        },
+        {
+          "source": "tucson_cars",
+          "scope": {"brand": "hyundai", "model_year": 2026, "market": "US", "trim": "Limited"},
+          "text": "Cars.com 的 Limited AWD 实车视频文字稿描述中控台下方有独立的电容式空调面板。"
+        },
+        {
+          "source": "tucson_jd",
+          "scope": {"brand": "hyundai", "model_year": 2026, "market": "US", "trim": "Limited"},
+          "text": "J.D. Power 的 Limited 实测区分了温度实体旋钮和独立触控面板。应分开对照调温与除雾的操作。"
+        },
+        {
+          "source": "tucson_climate_photo",
+          "scope": {"brand": "hyundai", "model_year": 2026, "market": "US", "trim": "Limited"},
+          "text": "Cars.com 图集标注为 2026 Limited AWD 的空调面板特写，可回到原始评测对照。"
+        },
+        {
+          "source": "tucson_hvac",
+          "scope": {"brand": "hyundai", "model_year": 2026, "market": "US"},
+          "text": "Hyundai 官方通用教程可从 01:11 查看前挡与后窗除霜章节。当前还缺 Limited 样车对应按键的连续画面。"
+        }
+      ]
+    },
+    {
+      "dimension": "ecosystem",
+      "title": "同一台 iPhone 首次无线连接，熄火后重连",
+      "protocol": "固定手机和 iOS 版本，清除历史配对。首次无线连接后打开地图和播放音频，熄火再上电，检查是否自动恢复地图与音频。",
+      "next_check": "每车重复相同次数，记录从车机启动到可使用的时间、失败次数与手动恢复步骤。另用同一 Android 设备验证 Android Auto。",
+      "observations": [
+        {
+          "source": "honda_carplay",
+          "scope": {"brand": "honda", "model_year": 2026, "market": "US"},
+          "text": "Google built-in 版手册的无线配对入口为「常规设置 → 连接 → 管理设备连接」。手册注明无线 CarPlay 与 AT&T 车载热点不能同时运行，可用 USB 替代。"
+        },
+        {
+          "source": "tucson_cars",
+          "scope": {"brand": "hyundai", "model_year": 2026, "market": "US", "trim": "Limited"},
+          "text": "实车视频文字稿确认 Limited AWD 提供无线 CarPlay 和 Android Auto，未记录首次配对或重新上电的用时。"
+        }
+      ]
+    }
+  ]
+}

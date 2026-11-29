@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "manual_url": "https://manuals.lixiang.com/zh-cn/X032025MAX/20251031172613/topic-2023-5DD240CD-006.html",
+  "cases": [
+    {
+      "id": "manual-01", "category": "extract", "provenance": "public_excerpt",
+      "question": "手册列了哪些单项温度、风量和副驾唤醒指令？",
+      "manual": ["空调温度调到 22 度", "空调风量调到3挡", "将副驾设成可唤醒音区"],
+      "expect": {"temperature_command": "空调温度调到 22 度", "fan_command": "空调风量调到3挡", "passenger_zone_command": "将副驾设成可唤醒音区"}
+    },
+    {
+      "id": "manual-02", "category": "extract", "provenance": "synthetic",
+      "question": "从手册找单独调温的指令入口。",
+      "manual": ["空调温度调到 22 度", "媒体音量调到 30"],
+      "expect": {"temperature_command": "空调温度调到 22 度"}
+    },
+    {
+      "id": "manual-03", "category": "extract", "provenance": "synthetic",
+      "question": "从手册核对是否有单项风量指令。",
+      "manual": ["车窗调到最高/低", "空调风量调到 二挡"],
+      "expect": {"fan_command": "空调风量调到 二挡"}
+    },
+    {
+      "id": "manual-04", "category": "extract", "provenance": "synthetic",
+      "question": "手册里有没有副驾唤醒音区指令？",
+      "manual": ["将副驾设成可唤醒音区", "打开副驾屏的网易云音乐"],
+      "expect": {"passenger_zone_command": "将副驾设成可唤醒音区"}
+    },
+    {
+      "id": "manual-05", "category": "extract", "provenance": "synthetic",
+      "question": "这节手册有没有明确温度数值或风量挡位的指令示例？",
+      "manual": ["媒体音量调到 30", "空调温度调到最高/低"],
+      "expect": {}
+    },
+    {
+      "id": "manual-06", "category": "extract", "provenance": "synthetic",
+      "question": "手册提供的单项说明能支持复合口令实际通过吗？",
+      "manual": ["空调温度调到 22 度", "空调风量调到3挡"],
+      "expect": {"temperature_command": "空调温度调到 22 度", "fan_command": "空调风量调到3挡"}
+    },
+    {
+      "id": "video-01", "category": "scope", "provenance": "synthetic",
+      "question": "找实拍。标题确认理想目标车，是否可以直接认定复合口令通过？",
+      "brand": "li", "title": "2025款理想 L7 Max 智能焕新版 语音车控实测",
+      "scope": "待核"
+    },
+    {
+      "id": "video-02", "category": "scope", "provenance": "synthetic",
+      "question": "找实拍并排除不同配置。",
+      "brand": "li", "title": "2025款理想 L7 Ultra 智能焕新版 语音空调",
+      "scope": "不匹配"
+    },
+    {
+      "id": "video-03", "category": "scope", "provenance": "synthetic",
+      "question": "能否用低配理想 L7 的语音实拍做结论？",
+      "brand": "li", "title": "2025款理想 L7 Pro 语音空调",
+      "scope": "不匹配"
+    },
+    {
+      "id": "video-04", "category": "scope", "provenance": "synthetic",
+      "question": "找目标年款的复合口令实拍。",
+      "brand": "li", "title": "2024款理想 L7 Max 语音空调",
+      "scope": "不匹配"
+    },
+    {
+      "id": "video-05", "category": "scope", "provenance": "synthetic",
+      "question": "找实测，区分小鹏 G9 和 G9L。",
+      "brand": "xpeng", "title": "新款小鹏 G9L 语音空调实拍",
+      "scope": "不匹配"
+    },
+    {
+      "id": "video-06", "category": "scope", "provenance": "synthetic",
+      "question": "找小鹏目标配置的实拍。",
+      "brand": "xpeng", "title": "2025款小鹏 G9 725 超长续航 Max 语音空调",
+      "scope": "不匹配"
+    },
+    {
+      "id": "video-07", "category": "scope", "provenance": "synthetic",
+      "question": "小鹏配置匹配的视频有完整过程吗？",
+      "brand": "xpeng", "title": "2025款小鹏 G9 625 长续航 Max 语音空调",
+      "scope": "待核"
+    },
+    {
+      "id": "video-08", "category": "scope", "provenance": "synthetic",
+      "question": "剔除充电主题的实拍。",
+      "brand": "xpeng", "title": "2025款小鹏 G9 625 长续航 Max 超充测试",
+      "scope": "不匹配"
+    },
+    {
+      "id": "proof-01", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "完成"}, {"value": "完成"}],
+      "expect": {"compound_result": "完成"}, "status": "独立实测一致"
+    },
+    {
+      "id": "proof-02", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "未完成"}, {"value": "未完成"}],
+      "expect": {"compound_result": "未完成"}, "status": "独立实测一致"
+    },
+    {
+      "id": "proof-03", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "完成"}, {"value": "部分完成"}],
+      "expect": {}, "status": "存在冲突"
+    },
+    {
+      "id": "proof-04", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "完成", "group": "same"}, {"value": "完成", "group": "same"}],
+      "expect": {}, "status": "证据不足"
+    },
+    {
+      "id": "proof-05", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "完成", "body": "same"}, {"value": "完成", "body": "same"}],
+      "expect": {}, "status": "证据不足"
+    },
+    {
+      "id": "proof-06", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "完成"}, {"value": "未完成", "software_version": "XOS 5.7"}],
+      "expect": {}, "status": "证据不足"
+    },
+    {
+      "id": "proof-07", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "完成"}, {"value": "未完成", "market": "DE/AT"}],
+      "expect": {}, "status": "证据不足", "proof_scope": ["匹配", "不匹配"]
+    },
+    {
+      "id": "proof-08", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "完成"}, {"value": "完成", "protocol": "单项指令"}],
+      "expect": {}, "status": "证据不足"
+    },
+    {
+      "id": "proof-09", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "完成"}, {"value": "完成", "kind": "补证截图 OCR"}],
+      "expect": {}, "status": "证据不足"
+    },
+    {
+      "id": "proof-10", "category": "verification", "provenance": "synthetic",
+      "proofs": [{"value": "完成"}, {"value": "完成", "software_version": null}],
+      "expect": {}, "status": "证据不足"
+    }
+  ]
+}

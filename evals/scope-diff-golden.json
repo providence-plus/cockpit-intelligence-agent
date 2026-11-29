@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "provenance": "public_manufacturer_specifications",
+  "cases": [
+    {
+      "axis": "market",
+      "question": "2026 Sport Hybrid 在美国和加拿大的官网屏幕规格是否一致？",
+      "scopes": [["US", 2026, "Sport Hybrid"], ["CA", 2026, "Sport Hybrid"]],
+      "rows": {"display": ["9", "9", "一致", "0"], "cluster": ["7", "7", "一致", "0"]}
+    },
+    {
+      "axis": "model_year",
+      "question": "美版 Sport Touring Hybrid 从 2025 到 2026 的官网仪表规格怎么变？",
+      "scopes": [["US", 2025, "Sport Touring Hybrid"], ["US", 2026, "Sport Touring Hybrid"]],
+      "rows": {"display": ["9", "9", "一致", "0"], "cluster": ["7", "10.2", "存在差异", "3.2"]}
+    },
+    {
+      "axis": "trim",
+      "question": "2026 美版 Sport Hybrid 与 Sport Touring Hybrid 的官网屏幕规格有何差异？",
+      "scopes": [["US", 2026, "Sport Hybrid"], ["US", 2026, "Sport Touring Hybrid"]],
+      "rows": {"display": ["9", "9", "一致", "0"], "cluster": ["7", "10.2", "存在差异", "3.2"]}
+    }
+  ]
+}
