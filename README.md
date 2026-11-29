@@ -49,7 +49,7 @@ python -m app.prepare_demo
 python -m uvicorn app.workbench_api:app --host 127.0.0.1 --port 8511
 ```
 
-打开 <http://127.0.0.1:8511>，从「新建研究」进；也可以直接看工作台里已有的示例调查。端口可自行修改。
+打开 <http://127.0.0.1:8511>。首次打开看到的是内置的示例视图（工作台、报告、矩阵、审计都可以点）；想看一次真实调查，去「新建研究」提一个问题，示例车型的公开资料已在前一步准备好。端口可自行修改。
 
 示例报告的 Markdown 版本在 [docs/sample-report.md](docs/sample-report.md)，可以先读它再跑界面。
 
